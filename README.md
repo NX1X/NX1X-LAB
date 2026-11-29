@@ -55,7 +55,7 @@ I won't go into the full architecture here for privacy and security reasons. If 
 - **Ansible** - Configuration management
 - **GitLab CE (self-hosted)** - Git, CI/CD, and container registry
 - **Docker + Docker Compose** - Containerized services
-- **Kubernetes** - Container orchestration
+- **Kubernetes** - Container orchestration with GitOps (ArgoCD)
 
 ## Security
 
