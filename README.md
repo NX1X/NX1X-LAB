@@ -10,7 +10,7 @@ I've always been a multi-disciplinary person - every layer of technology interes
 
 NX1X LAB started in May 2023 as a homelab, and since March 2025 it has grown into my R&D lab: a company-like infrastructure I planned and built from scratch. I started from power and the physical network, and moved up through virtualization, automation, security, and observability.
 
-I run it with production rules - everything as code, every change through a merge request, and monitoring and backups from day one. It's where I try, test, break, and learn - and where I run AI-agent security research in an isolated environment.
+I run it with production rules - everything as code, every change through a merge request, and monitoring and backups from day one. It's where I try, test, break, and learn - and where I run AI agents and local LLMs in an isolated environment.
 
 I won't go into the full architecture here for privacy and security reasons. If you have questions or want to know more, feel free to reach out: [nx1xlab.dev/contact](https://nx1xlab.dev/contact/)
 
@@ -27,7 +27,7 @@ I won't go into the full architecture here for privacy and security reasons. If 
 
 - **Everything as code** - infrastructure, configuration, and pipelines live in Git, and every change goes through a merge request
 - **Security by design** - deny-by-default, least privilege, and no secrets in Git
-- **Isolation** - several separate environments; the research zone is treated as hostile by design
+- **Isolation** - several separate environments; the AI zone is treated as hostile by design
 - **Observability** - centralized logs, metrics, and alerts
 - **Recoverability** - encrypted, verified backups
 
@@ -75,9 +75,9 @@ I won't go into the full architecture here for privacy and security reasons. If 
 - **Prometheus + Grafana** - Metrics and dashboards
 - **Alerts** - Real-time alerts for infrastructure and security events
 
-## AI-Agent Security Research
+## AI Infrastructure
 
-- An isolated environment for running AI agents and security tools - treated as hostile by design
+- An isolated environment for running AI agents and local LLMs - treated as hostile by design
 - Sandboxed, disposable workloads
 - AI coding agents help write IaC and docs - with no infrastructure access and human review on every change
 
